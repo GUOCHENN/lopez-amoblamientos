@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://guochenn.github.io/lopez-amoblamientos/sitemap.xml

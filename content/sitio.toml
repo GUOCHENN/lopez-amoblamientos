@@ -1,0 +1,57 @@
+# Datos generales. Todo lo que está acá aparece en la web al volver a generarla.
+nombre = "Lopez Amoblamientos"
+ciudad = "Las Flores, Buenos Aires"
+email = "hola@lopezamoblamientos.ar"
+telefono = "+54 9 11 0000 0000"        # PENDIENTE: número real
+whatsapp = "5491100000000"              # PENDIENTE: el mismo número, solo cifras
+instagram = "https://instagram.com/lopezamoblamientos"
+url = "https://guochenn.github.io/lopez-amoblamientos/"
+descripcion = "Lopez Amoblamientos diseña, fabrica e instala cocinas, placares y muebles de madera a medida en Las Flores, Buenos Aires."
+rubros = ["Cocinas", "Placares", "Vestidores", "Bibliotecas", "Mesas", "Vanitorys", "Escritorios", "Puertas", "Racks"]
+presentacion = "Cada casa tiene sus propias medidas. Las tomamos en persona, dibujamos cada pieza y la fabricamos en nuestro taller para que encaje al milímetro, sin rellenos ni ajustes de último momento."
+consultas = ["Cocina", "Placard o vestidor", "Biblioteca o living", "Mueble a pedido", "Proyecto integral"]
+
+[[servicios]]
+titulo = "Cocinas"
+texto = "Bajo mesadas, alacenas, islas y despensas pensadas alrededor de cómo cocinás."
+foto = "photo-1600566753190-17f0baa2a6c3"
+
+[[servicios]]
+titulo = "Placares y vestidores"
+texto = "Interiores organizados a tu ropa, con frentes que acompañan el dormitorio."
+foto = "photo-1616486338812-3dadae4b4ace"
+
+[[servicios]]
+titulo = "Bibliotecas y living"
+texto = "Estanterías, racks y muebles de guardado que ordenan sin cargar el ambiente."
+foto = "photo-1618220179428-22790b461013"
+
+[[servicios]]
+titulo = "Muebles a pedido"
+texto = "Mesas, escritorios, vanitorys y piezas únicas para un rincón específico."
+foto = "photo-1555041469-a586c61ea9bc"
+
+[[servicios]]
+titulo = "Proyectos integrales"
+texto = "Toda la carpintería de una casa o un local, con una misma mirada de principio a fin."
+foto = "photo-1600607688969-a5bfcd646154"
+
+[[pasos]]
+titulo = "Consulta"
+texto = "Nos contás qué necesitás, por WhatsApp o en persona. Si tenés fotos o ideas guardadas, mejor."
+
+[[pasos]]
+titulo = "Medición"
+texto = "Vamos a tu casa y tomamos cada medida en el lugar, con escuadra y nivel. Nada a ojo."
+
+[[pasos]]
+titulo = "Diseño"
+texto = "Te mostramos el plano, el material y el presupuesto. Ajustamos juntos hasta que cierre."
+
+[[pasos]]
+titulo = "Fabricación"
+texto = "Cortamos, armamos y terminamos cada pieza en nuestro taller de Las Flores."
+
+[[pasos]]
+titulo = "Instalación"
+texto = "Llevamos el mueble terminado, lo colocamos y dejamos todo limpio."

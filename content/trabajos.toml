@@ -1,0 +1,49 @@
+# Un bloque [[trabajo]] por proyecto; el orden es el de la web.
+# Las fotos pueden ser un archivo de content/fotos (por ejemplo "cocina-1.jpg") o un id de Unsplash ("photo-…").
+# ejemplo = true marca los trabajos de muestra: `lopez check` los recuerda hasta que se reemplacen.
+
+[[trabajo]]
+slug = "cocina-roble-natural"
+titulo = "Cocina Roble Natural"
+tipo = "Cocina a medida"
+lugar = "Palermo, Buenos Aires"
+material = "Roble natural"
+medidas = "4,20 × 2,60 m"
+ejemplo = true
+texto = "Una cocina abierta que necesitaba ordenar la vida cotidiana sin perder la calidez del departamento. Diseñamos una composición completa en roble natural, con frentes enmarcados y una isla que acompaña la circulación."
+fotos = ["photo-1556912173-3bb406ef7e77", "photo-1600566753086-00f18fb6b3ea", "photo-1556911220-e15b29be8c8f", "photo-1600607687920-4e2a09cf159d"]
+antes = "photo-1556912173-3bb406ef7e77"
+despues = "photo-1600566753086-00f18fb6b3ea"
+
+[[trabajo]]
+slug = "biblioteca-liniers"
+titulo = "Biblioteca Liniers"
+tipo = "Biblioteca de pared"
+lugar = "Liniers, Buenos Aires"
+material = "Petiribí y hierro"
+medidas = "3,80 × 2,90 m"
+ejemplo = true
+texto = "Una biblioteca de pared completa para reunir libros, objetos y el paso de la luz. La estructura combina estantes de madera maciza con una trama liviana de hierro pintado."
+fotos = ["photo-1618220179428-22790b461013", "photo-1618221195710-dd6b41faaea6", "photo-1549490349-8643362247b5"]
+
+[[trabajo]]
+slug = "vestidor-belgrano"
+titulo = "Vestidor Belgrano"
+tipo = "Vestidor"
+lugar = "Belgrano, Buenos Aires"
+material = "Guatambú teñido"
+medidas = "2,40 × 2,50 m"
+ejemplo = true
+texto = "Un vestidor sereno y preciso, resuelto con módulos abiertos para que cada objeto tenga su lugar. La madera teñida unifica el conjunto y aporta profundidad al dormitorio."
+fotos = ["photo-1616486338812-3dadae4b4ace", "photo-1600607687920-4e2a09cf159d", "photo-1618221195710-dd6b41faaea6"]
+
+[[trabajo]]
+slug = "casa-chacarita"
+titulo = "Casa Chacarita"
+tipo = "Proyecto integral"
+lugar = "Chacarita, Buenos Aires"
+material = "Paraíso y laca mineral"
+medidas = "6 ambientes"
+ejemplo = true
+texto = "Muebles integrados para una casa que pedía continuidad entre los ambientes. Trabajamos puertas, guardado y piezas especiales bajo una misma paleta de materiales."
+fotos = ["photo-1600607688969-a5bfcd646154", "photo-1618220179428-22790b461013", "photo-1555041469-a586c61ea9bc"]

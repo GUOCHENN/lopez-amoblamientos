@@ -1,0 +1,17 @@
+[package]
+name = "motion"
+version.workspace = true
+edition.workspace = true
+description = "Everything that moves in the browser"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+planner = { path = "../planner" }
+wasm-bindgen = "*"
+js-sys = "*"
+
+[dependencies.web-sys]
+version = "*"
+features = ["Window","Document","Element","HtmlElement","HtmlInputElement","HtmlDialogElement","HtmlImageElement","HtmlFormElement","HtmlCollection","NodeList","DomRect","DomStringMap","DomTokenList","CssStyleDeclaration","MediaQueryList","EventTarget","Event","MouseEvent","PointerEvent","KeyboardEvent","FocusEvent","IntersectionObserver","IntersectionObserverEntry","IntersectionObserverInit","ResizeObserver","FormData","Location","History","Navigator","Clipboard","ScrollToOptions","ScrollBehavior","AddEventListenerOptions","Performance"]
